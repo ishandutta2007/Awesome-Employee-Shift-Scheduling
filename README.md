@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Employee-Shift-Scheduling/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Shift-Scheduling?style=for-the-badge&color=gold" alt="GitHub Stars" /></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Employee-Shift-Scheduling/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Employee-Shift-Scheduling?style=for-the-badge&color=gold" alt="GitHub_Stars" /></a>
   <a href="https://github.com/ishandutta2007/Awesome-Employee-Shift-Scheduling/network/members"><img src="https://img.shields.io/github/forks/ishandutta2007/Awesome-Employee-Shift-Scheduling?style=for-the-badge&color=blue" alt="GitHub Forks" /></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -43,18 +43,18 @@ Sorted descending by **Company Size (Revenue / Valuation)**.
 
 ## 🛠️ Open-Source
 
-Sorted descending by **GitHub Stars**.
+Sorted descending by **GitHub_Stars**.
 
-- **[Odoo](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) — Full-featured open-source ERP suite with Planning and Shifts modules for employee scheduling.
-- **[Cal.com](https://github.com/calcom/cal.com)** [![GitHub stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers) — Open-source scheduling infrastructure for teams, shift availability, and resource booking.
-- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) — Modern open-source HR and payroll software with shift management, attendance, and leave tracking.
-- **[solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers) — Modern open-source time tracker for freelancers and teams with project and shift tracking.
-- **[Kimai](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) — Open-source time-tracking application with team, project, and shift/activity tracking.
-- **[Easy!Appointments](https://github.com/alextselegidis/easyappointments)** [![GitHub stars](https://img.shields.io/github/stars/alextselegidis/easyappointments?style=social&color=white)](https://github.com/alextselegidis/easyappointments/stargazers) — Open-source appointment and staff schedule management web application.
-- **[Timefold Solver](https://github.com/TimefoldAI/timefold-solver)** [![GitHub stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers) — Open-source constraint solver (forked from OptaPlanner) with employee shift rostering templates.
-- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) — Open-source HRMS with shift requests, rotating shifts, attendance, and leave management.
-- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) — Open-source human resource management system with work shifts, time, and attendance modules.
-- **[LibreBooking](https://github.com/effgarces/LibreBooking)** [![GitHub stars](https://img.shields.io/github/stars/effgarces/LibreBooking?style=social&color=white)](https://github.com/effgarces/LibreBooking/stargazers) — Open-source resource and schedule management system (forked from Booked Scheduler).
+- **[Odoo](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers) — Full-featured open-source ERP suite with Planning and Shifts modules for employee scheduling.
+- **[Cal.com](https://github.com/calcom/cal.com)** [![GitHub_Stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers) — Open-source scheduling infrastructure for teams, shift availability, and resource booking.
+- **[Frappe HR](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers) — Modern open-source HR and payroll software with shift management, attendance, and leave tracking.
+- **[solidtime](https://github.com/solidtime-io/solidtime)** [![GitHub_Stars](https://img.shields.io/github/stars/solidtime-io/solidtime?style=social&color=white)](https://github.com/solidtime-io/solidtime/stargazers) — Modern open-source time tracker for freelancers and teams with project and shift tracking.
+- **[Kimai](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers) — Open-source time-tracking application with team, project, and shift/activity tracking.
+- **[Easy!Appointments](https://github.com/alextselegidis/easyappointments)** [![GitHub_Stars](https://img.shields.io/github/stars/alextselegidis/easyappointments?style=social&color=white)](https://github.com/alextselegidis/easyappointments/stargazers) — Open-source appointment and staff schedule management web application.
+- **[Timefold Solver](https://github.com/TimefoldAI/timefold-solver)** [![GitHub_Stars](https://img.shields.io/github/stars/TimefoldAI/timefold-solver?style=social&color=white)](https://github.com/TimefoldAI/timefold-solver/stargazers) — Open-source constraint solver (forked from OptaPlanner) with employee shift rostering templates.
+- **[Horilla](https://github.com/horilla-opensource/horilla)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla-opensource/horilla?style=social&color=white)](https://github.com/horilla-opensource/horilla/stargazers) — Open-source HRMS with shift requests, rotating shifts, attendance, and leave management.
+- **[OrangeHRM](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers) — Open-source human resource management system with work shifts, time, and attendance modules.
+- **[LibreBooking](https://github.com/effgarces/LibreBooking)** [![GitHub_Stars](https://img.shields.io/github/stars/effgarces/LibreBooking?style=social&color=white)](https://github.com/effgarces/LibreBooking/stargazers) — Open-source resource and schedule management system (forked from Booked Scheduler).
 
 ---
 
@@ -72,3 +72,12 @@ If you found this list helpful, please consider:
 - 🍴 **Forking** and contributing more open-source or SaaS tools
 - 📢 **Sharing** it with your team or community
 - ☕ **[Buying me a coffee / Sponsoring on GitHub](https://github.com/sponsors/ishandutta2007)**
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Employee-Shift-Scheduling&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Employee-Shift-Scheduling_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Employee-Shift-Scheduling_growth.svg">
+  </picture>
+</a>
